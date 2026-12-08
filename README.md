@@ -3,6 +3,8 @@
 > **Museu Interativo da Computação: Uma Jornada pela Evolução Tecnológica no Mundo e no Brasil**  
 > **Faculdade SENAI FATESG** • Bacharelado em Engenharia de Software (6º Período) • Projeto Integrador 2026/2
 
+[![React/TypeScript](https://img.shields.io/badge/React%2FTypeScript-blue
+)](https://reactnative.dev/)
 [![Java](https://img.shields.io/badge/Java-17-orange?logo=openjdk)](https://openjdk.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.5-brightgreen?logo=springboot)](https://spring.io/projects/spring-boot)
 [![JUnit 5](https://img.shields.io/badge/Testes-JUnit%205%20%2B%20Mockito-red?logo=junit5)](https://junit.org/junit5/)
