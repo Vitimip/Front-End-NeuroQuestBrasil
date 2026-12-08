@@ -5,7 +5,6 @@
 
 [![Java](https://img.shields.io/badge/Java-17-orange?logo=openjdk)](https://openjdk.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.5-brightgreen?logo=springboot)](https://spring.io/projects/spring-boot)
-[![HTML5 Canvas](https://img.shields.io/badge/Front--end-HTML5%20Canvas%20%7C%20Tailwind%20CSS-blue?logo=html5)](https://developer.mozilla.org/pt-BR/docs/Web/API/Canvas_API)
 [![JUnit 5](https://img.shields.io/badge/Testes-JUnit%205%20%2B%20Mockito-red?logo=junit5)](https://junit.org/junit5/)
 [![Licença](https://img.shields.io/badge/Acesso-Gratuito%20(Educacional)-10B981)](#)
 
@@ -40,8 +39,8 @@ O repositório está organizado em dois módulos principais:
 
 ```text
 PROJETOINTEGRADOR/
-├── neuroquest-frontend/        # Jogo 2.5D em HTML5 Canvas, JS modular, Tailwind CSS e Web Audio API
-│   └── index.html
+├── neuroquest-frontend/        # Jogo 2.5D em React/TypeScript e Web Audio API
+│   └── src/main/...(.tsx/.ts)
 ├── neuroquest-backend/         # API REST de telemetria e Learning Analytics (Spring Boot 3.3.5)
 │   ├── src/main/java/...       # Controller, Service, Repository, Model/DTO, CorsConfig e GlobalExceptionHandler
 │   └── src/test/java/...       # Testes unitários automatizados (JUnit 5 + Mockito)
@@ -49,7 +48,7 @@ PROJETOINTEGRADOR/
 ```
 
 ### Stack Tecnológica
-* **Front-end:** HTML5 Canvas 2D (60 FPS), JavaScript (ES6+), Tailwind CSS, sintetizador procedural via **Web Audio API 16-bit**, controles híbridos (Desktop `WASD`/Setas/Mouse + Mobile Touch D-Pad).
+* **Front-end:** React e TypeScript, sintetizador procedural via **Web Audio API 16-bit**, controles híbridos (Desktop `WASD`/Setas/Mouse + Mobile Touch D-Pad).
 * **Back-end:** Java 17, Spring Boot 3.3.5, Spring Data JPA, Bean Validation, Banco H2 em memória (`jdbc:h2:mem:neuroquestdb`).
 * **Qualidade & Testes:** JUnit 5 e Mockito (`InteracaoServiceTest.java`).
 * **UX / IHC:** Projetado com base nas **Heurísticas de Nielsen** (feedback imediato de status, controles multimodais e verificação pedagógica anti-repetição nos diálogos).
